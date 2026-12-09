@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @azmaintkb
+/src/backend/database.py      @azmaintkb
+/src/backend/routers/auth.py  @azmaintkb
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @azmaintkb
